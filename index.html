@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Материалы</title>
+    <style>
+        body { 
+            font-family: system-ui, -apple-system, sans-serif; 
+            max-width: 800px; 
+            margin: 40px auto; 
+            padding: 0 20px; 
+            background: #f5f5f7; 
+            color: #1d1d1f; 
+        }
+        h1 { 
+            font-size: 1.5rem; 
+            margin-bottom: 1.5rem; 
+            text-align: center; 
+        }
+        .section-title {
+            font-size: 1.1rem;
+            color: #86868b;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .video-card { 
+            background: #fff; 
+            border-radius: 12px; 
+            padding: 20px; 
+            margin-bottom: 24px; 
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08); 
+        }
+        .video-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* Пропорции 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            background: #000;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .file-list { 
+            background: #fff; 
+            border-radius: 12px; 
+            padding: 10px 20px; 
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08); 
+        }
+        .file-link { 
+            display: flex; 
+            align-items: center; 
+            gap: 12px; 
+            padding: 15px 0; 
+            text-decoration: none; 
+            color: inherit; 
+            border-bottom: 1px solid #f0f0f0;
+            transition: opacity 0.2s;
+        }
+        .file-link:last-child {
+            border-bottom: none;
+        }
+        .file-link:hover {
+            opacity: 0.7;
+        }
+        .icon { 
+            font-size: 1.5rem; 
+        }
+        .file-title {
+            font-weight: 500;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Материалы</h1>
+
+<div class="section-title">Видео</div>
+
+<!-- ========================================== -->
+<!-- БЛОК 1: МЕДИАВИЗИТКА -->
+<!-- ========================================== -->
+<div class="video-card">
+    <div class="video-title">Медиавизитка</div>
+    <div class="video-container">
+        <!-- ВСТАВЬТЕ ССЫЛКУ НА ВИДЕО 1 (МЕДИАВИЗИТКА) ВМЕСТО ТЕКСТА "ССЫЛКА_НА_ВИДЕО_1" -->
+        <iframe src="https://vimeo.com/1255091862" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+</div>
+
+<!-- ========================================== -->
+<!-- БЛОК 2: ОТСЛЕЖИВАНИЕ ПОСЕЩАЕМОСТИ -->
+<!-- ========================================== -->
+<div class="video-card">
+    <div class="video-title">Отслеживание посещаемости</div>
+    <div class="video-container">
+        <!-- ВСТАВЬТЕ ССЫЛКУ НА ВИДЕО 2 (ОТСЛЕЖИВАНИЕ ПОСЕЩАЕМОСТИ) ВМЕСТО ТЕКСТА "ССЫЛКА_НА_ВИДЕО_2" -->
+        <iframe src="https://vimeo.com/1255092694" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+</div>
+
+<!-- ========================================== -->
+<!-- БЛОК 3: ХИМИЧЕСКИЙ СТОРОЖ -->
+<!-- ========================================== -->
+<div class="video-card">
+    <div class="video-title">Химический сторож</div>
+    <div class="video-container">
+        <!-- ВСТАВЬТЕ ССЫЛКУ НА ВИДЕО 3 (ХИМИЧЕСКИЙ СТОРОЖ) ВМЕСТО ТЕКСТА "ССЫЛКА_НА_ВИДЕО_3" -->
+        <iframe src="https://vimeo.com/1255093052" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+</div>
+
+<div class="section-title">Документы</div>
+
+<div class="file-list">
+    <!-- ========================================== -->
+    <!-- PDF 1: КОНКУРСЫ (замените ВАШ_ЛОГИН и ИМЯ_РЕПОЗИТОРИЯ) -->
+    <!-- ========================================== -->
+    <a href="https://ВАШ_ЛОГИН.github.io/ИМЯ_РЕПОЗИТОРИЯ/konkursy.pdf" class="file-link" target="_blank">
+        <div class="icon">📄</div>
+        <div class="file-title">Конкурсы учителей РРЛ</div>
+    </a>
+
+    <!-- ========================================== -->
+    <!-- PDF 2: ПУБЛИКАЦИИ (замените ВАШ_ЛОГИН и ИМЯ_РЕПОЗИТОРИЯ) -->
+    <!-- ========================================== -->
+    <a href="https://ВАШ_ЛОГИН.github.io/ИМЯ_РЕПОЗИТОРИЯ/publikacii.pdf" class="file-link" target="_blank">
+        <div class="icon">📄</div>
+        <div class="file-title">Публикации учителей РРЛ</div>
+    </a>
+
+    <!-- ========================================== -->
+    <!-- PDF 3: ТРАНСЛЯЦИЯ ОПЫТА (замените ВАШ_ЛОГИН и ИМЯ_РЕПОЗИТОРИЯ) -->
+    <!-- ========================================== -->
+    <a href="https://ВАШ_ЛОГИН.github.io/ИМЯ_РЕПОЗИТОРИЯ/opyt.pdf" class="file-link" target="_blank">
+        <div class="icon">📄</div>
+        <div class="file-title">Трансляция опыта работы учителей РРЛ</div>
+    </a>
+
+    <!-- ========================================== -->
+    <!-- PDF 4: ИГРАЕМ ИСТОРИЮ (замените ВАШ_ЛОГИН и ИМЯ_РЕПОЗИТОРИЯ) -->
+    <!-- ========================================== -->
+    <a href="https://ВАШ_ЛОГИН.github.io/ИМЯ_РЕПОЗИТОРИЯ/history.pdf" class="file-link" target="_blank">
+        <div class="icon">📄</div>
+        <div class="file-title">Играем историю</div>
+    </a>
+</div>
+
+</body>
+</html>
